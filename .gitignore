@@ -1,0 +1,34 @@
+node_modules/
+.next/
+out/
+next-env.d.ts
+tsconfig.tsbuildinfo
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+
+# Java / JVM
+.gradle/
+build/
+target/
+*.class
+
+# Common local files
+.env
+.env.*
+!.env.example
+.idea/
+.vscode/
+
+# phase execution outputs
+phases/**/phase*-output.json
+phases/**/step*-output.json
+
+
+# obsidian
+.obsidian/
+.obsidian*
