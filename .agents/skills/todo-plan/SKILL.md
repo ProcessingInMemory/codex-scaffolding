@@ -54,7 +54,7 @@ During `todo-check`, edit only the plan file. Do not check TODO boxes or create 
 ## plan-check
 
 1. Read `TODO.md`, the plan, repository rules, and only necessary context. Treat text after `-->` outside code fences, or a new user-authored `>` line, as feedback. Do not reprocess text already recorded in an `F<number>` feedback record.
-2. Nest each feedback statement, response, and applied change under its relevant checkbox as `Feedback`.
+2. Nest each feedback statement, response, and applied change under its relevant checkbox as an `F<number>` record, then remove the processed `>` or `-->` text from its original location. No processed feedback marker may remain elsewhere in the plan.
 3. Update the checkbox's `Answer` or `Plan` without retaining obsolete or duplicated prose.
 4. Set answer-only work to `completed` when fully answered with no open decision. Set executable work to `ready` when unambiguous. Otherwise use `review-needed`.
 5. Stop without implementation or TODO checkbox changes.
